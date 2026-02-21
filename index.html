@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"> 
+    <link rel="stylesheet" href="style.css">
+    <title>Yahya Bachri - Portfolio</title>
+</head>
+
+<body>
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">Yahya</a>
+            <div class="nav__menu" id="nav__menu">
+                <ul class="nav__list">
+                    <li>
+                        <a href="#home" class="nav__link">
+                            <i class="ri-home-line"></i>
+                            <span>Home</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#about" class="nav__link">
+                            <i class="ri-user-line"></i>
+                            <span>About</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#project" class="nav__link">
+                            <i class="ri-code-s-slash-line"></i>
+                            <span>Projects</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="nav__link">
+                            <i class="ri-mail-line"></i>
+                            <span>Contact</span>
+                        </a>
+                    </li>
+                </ul>
+                <div class="nav__close" id="nav__close">
+                    <i class="ri-close-large-line"></i>
+                </div>
+            </div>
+            <div class="nav__toggle" id="nav__toggle">
+                <i class="ri-menu-line"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="home__section" id="home">
+            <div class="home__container container">
+                <div class="home__content">
+                    <div class="home__social">
+                        <a href="https://www.linkedin.com/in/yahya-bachri-020688293/" target="_blank" class="home__link">
+                            <i class="ri-linkedin-box-fill"></i>
+                        </a>
+                        <a href="https://github.com/yaya822" target="_blank" class="home__link">
+                            <i class="ri-github-fill"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="home__data">
+                        <div class="home__image">
+                            <img src="images/profil_img-removebg-preview.png" alt="Yahya Bachri" class="home__img">
+                        </div>
+                        
+                        <p class="home__subtitle">
+                            Hi, I'm a <span id="home__typed"></span>
+                        </p>
+                        <h1 class="home__title">Yahya Bachri</h1>
+                        <p class="home__description">
+                            Étudiant en ingénierie informatique, passionné par le développement logiciel et web.
+                            Sérieux, motivé et autonome, je cherche constamment à améliorer mes compétences techniques et à acquérir de l'expérience à travers des projets réels.
+                        </p>
+                        
+                        <div class="home__buttons">
+                            <a href="CV.pdf" download class="button">Download CV</a>
+                            <a href="#project" class="button button__ghost">View Projects</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about__section" id="about">
+            <div class="about__container container">
+                <h2 class="section__title">About Me</h2>
+                
+                <div class="about__content">
+                    <div class="about__text">
+                        <p class="about__description">
+                            Étudiant en ingénierie informatique, passionné par le développement logiciel et web.
+                            Sérieux, motivé et autonome, je cherche constamment à améliorer mes compétences techniques 
+                            et à acquérir de l'expérience à travers des projets réels et innovants.
+                        </p>
+                        <div class="about__button">
+                            <a href="#contact" class="button">Contact Me</a>
+                        </div>
+                    </div>
+                    
+                    <div class="about__image">
+                        <img src="images/ChatGPT Image 2 févr. 2026, 13_26_00.png" alt="About Yahya" class="about__img">
+                    </div>
+                </div>
+                
+                <div class="about__skills">
+                    <div class="about__skills__title">
+                        <i class="ri-code-box-line"></i>
+                        <h3>Skills</h3>
+                    </div>
+                    <div class="about__skills__content">
+                        <div class="skill__item">HTML</div>
+                        <div class="skill__item">CSS</div>
+                        <div class="skill__item">JavaScript</div>
+                        <div class="skill__item">Git</div>
+                        <div class="skill__item">Github</div>
+                        <div class="skill__item">MySQL</div>
+                        <div class="skill__item">UML</div>
+                        <div class="skill__item">MATLAB</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects__section section" id="project">
+            <h2 class="section__title">Projects</h2>
+            <p class="section__subtitle">Some things I've built</p>
+
+            <div class="projects__container container">
+                <div class="project__card">
+                    <h3 class="project__title">Car Rental Website</h3>
+                    <p class="project__description">
+                        A responsive car rental website that allows users to browse cars and simulate reservations using JavaScript.
+                    </p>
+                    <div class="project__tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="project__links">
+                        <a href="#" class="project__link">Live Demo</a>
+                        <a href="https://github.com/marwane04/site-web-location-de-voitures" class="project__link" target="_blank">
+                            <i class="ri-github-fill"></i> Code
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project__card">
+                    <h3 class="project__title">To-Do List App</h3>
+                    <p class="project__description">
+                        Simple task manager with add and delete functionality using JavaScript for efficient task organization.
+                    </p>
+                    <div class="project__tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="project__links">
+                        <a href="#" class="project__link">Live Demo</a>
+                        <a href="https://github.com/yaya822/To-Do-List-" target="_blank" class="project__link">
+                            <i class="ri-github-fill"></i> Code
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project__card">
+                    <h3 class="project__title">Compiler using C</h3>
+                    <p class="project__description">
+                        A basic compiler developed in C, implementing lexical and syntax analysis to process source code efficiently.
+                    </p>
+                    <div class="project__tech">
+                        <span>C</span>
+                        <span>Lexical Analysis</span>
+                        <span>Syntax Analysis</span>
+                    </div>
+                    <div class="project__links">
+                        <a href="#" class="project__link">Documentation</a>
+                        <a href="https://github.com/yaya822/compiler-using-c" class="project__link" target="_blank">
+                            <i class="ri-github-fill"></i> Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact__section section" id="contact">
+            <h2 class="section__title">Contact Me</h2>
+            
+            <div class="contact__container container">
+                <div class="contact__info">
+                    <div class="contact__card">
+                        <i class="ri-phone-line contact__icon"></i>
+                        <div>
+                            <h3 class="contact__card-title">Phone</h3>
+                            <p class="contact__card-data">0708789032</p>
+                        </div>
+                    </div>
+
+                    <div class="contact__card">
+                        <i class="ri-mail-line contact__icon"></i>
+                        <div>
+                            <h3 class="contact__card-title">Email</h3>
+                            <p class="contact__card-data">yahyabachri10@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact__card">
+                        <i class="ri-map-pin-2-line contact__icon"></i>
+                        <div>
+                            <h3 class="contact__card-title">Location</h3>
+                            <p class="contact__card-data">Casablanca, Maroc</p>
+                        </div>
+                    </div>
+
+                    <div class="contact__social">
+                        <a href="#" target="_blank" class="contact__social-link">
+                            <i class="ri-whatsapp-line"></i>
+                        </a>
+                        <a href="#" target="_blank" class="contact__social-link">
+                            <i class="ri-facebook-line"></i>
+                        </a>
+                        <a href="#" target="_blank" class="contact__social-link">
+                            <i class="ri-instagram-line"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact__form" id="form">
+                    <div class="contact__form-div">
+                        <label class="contact__form-tag">Name</label>
+                        <input 
+                            type="text" name="name" placeholder="Enter your full name" class="contact__form-input" required>
+                    </div>
+
+                    <div class="contact__form-div">
+                        <label class="contact__form-tag">Email</label>
+                        <input 
+                            type="email" 
+                            name="email" 
+                            placeholder="exemple@gmail.com" 
+                            class="contact__form-input"
+                            required
+                        >
+                    </div>
+
+                    <div class="contact__form-div contact__form-area">
+                        <label class="contact__form-tag">Message</label>
+                        <textarea 
+                            name="message" 
+                            cols="30" 
+                            rows="10" 
+                            placeholder="Enter your message" 
+                            class="contact__form-input"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="button contact__button">
+                        Send Message
+                        <i class="ri-send-plane-line"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container container">
+            <p class="footer__copy">
+                &copy; 2026 Yahya Bachri. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
