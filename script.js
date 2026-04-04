@@ -28,7 +28,7 @@ navLink.forEach(n=>n.addEventListener("click",linkAction));
 
 // Home typed.js // 
 const typedHome = new Typed('#home__typed',{
-    strings:['Web Developer','Designer'],
+    strings:['Web Developer','Computer Engineer'],
     typeSpeed:50,
     loop:true,
     backDelay:1000,
